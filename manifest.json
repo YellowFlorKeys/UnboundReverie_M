@@ -1,0 +1,39 @@
+{
+  "uid": "a8f4c2e1-7b3d-4e9a-9c12-6d5e8f0a1b2c",
+  "id": "UnboundReverie",
+  "name": "Unbound Reverie",
+  "version": "1.0.6",
+  "author": "Keys",
+  "authors": ["Keys"],
+  "category": "Content",
+  "type": "mod",
+  "summary": "General Content Mod focused on Master Mode with Parry and True Hitbox mechanics.",
+  "description": "",
+  "license": "MIT",
+  "links": [],
+  "pages": [],
+  "theme": {
+    "accent": "",
+    "panel": "",
+    "text": "",
+    "heading": "",
+    "button": "",
+    "buttonText": "",
+    "background": "",
+    "backgroundMode": "",
+    "backgroundScale": null,
+    "backgroundDim": null
+  },
+  "updated": "",
+  "featured": false,
+  "blVersion": 2,
+  "gameVersion": [],
+  "entry": "main.js",
+  "dependencies": [],
+  "localizedNames": {
+    "es-ES": "Unbound Reverie"
+  },
+  "localizedSummaries": {
+    "es-ES": "Mod de contenido orientado al modo Maestro con mecánicas de Parry y Hitbox modificado"
+  }
+}
